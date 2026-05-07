@@ -1,4 +1,4 @@
-package com.ericsson.shopflow.order.domain;
+package ericsson.dreamOrderMicroservice.domain;
 
 import com.fasterxml.jackson.annotation.JsonIgnore;
 import jakarta.persistence.*;

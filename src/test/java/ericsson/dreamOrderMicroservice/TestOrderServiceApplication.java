@@ -1,4 +1,4 @@
-package com.ericsson.shopflow.order;
+package ericsson.dreamOrderMicroservice;
 
 import org.springframework.boot.SpringApplication;
 

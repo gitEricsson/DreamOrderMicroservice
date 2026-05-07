@@ -1,4 +1,4 @@
-package com.ericsson.shopflow.order.domain;
+package ericsson.dreamOrderMicroservice.domain;
 
 /**
  * State machine for order lifecycle.

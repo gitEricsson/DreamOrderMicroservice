@@ -1,13 +1,10 @@
-package com.ericsson.shopflow.order.domain;
+package ericsson.dreamOrderMicroservice.domain;
 
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
-/**
- * Unit tests for OrderStatus enum — validates all expected states exist.
- */
 class OrderStatusTest {
 
     @Test

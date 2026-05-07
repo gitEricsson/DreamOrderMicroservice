@@ -1,4 +1,4 @@
-package com.ericsson.shopflow.order;
+package ericsson.dreamOrderMicroservice;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
